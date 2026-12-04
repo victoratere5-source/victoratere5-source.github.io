@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victor Atere · Physiotherapist</title>
+<meta name="description" content="Victor Oluwatosin Atere — physiotherapist, tDPT candidate, club physiotherapist at Remo Stars FC, health researcher, data analyst, AI training specialist and designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, clinical, warm — a sports physio's professional page
+   IDEA: the matchday pitch and the player screening sheet
+   PICTURE: pitch markings drawn behind a screening card of key facts
+   COLOUR and TYPE: deep pitch-night blue, white, coral accent; Times New Roman throughout, italic for labels
+   LAYOUT: hero band, then calm sections under a sticky link row */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1524);--soft:light-dark(#f2f5fb,#141e31);--ink:light-dark(#121a2a,#e9eef8);--mute:light-dark(#4d5870,#a6b1c7);--line:light-dark(#dde3ef,#26324a);--blue:#1d3fae;--deep:#0d1a45;--coral:#ff5a3c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Times New Roman",Times,Tinos,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Times New Roman",Times,Tinos,serif;letter-spacing:0;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:22px}
+h3{font-size:19px;font-weight:700}
+a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.mute{color:var(--mute)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.hero svg.pitch{position:absolute;inset:0;width:100%;height:100%;opacity:.16}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,6vw,60px);font-weight:800}
+.hero .role{font-style:italic;font-size:clamp(17px,2vw,20px);color:#c9d4f2;margin:14px 0 26px;max-width:36em}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn.main{background:var(--coral);border-color:var(--coral);color:#1a0a06}
+.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.card{background:#fff;color:#121a2a;border-radius:18px;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.card .tag{font-size:15px;font-style:italic;color:#4d5870}
+.card dl{margin:14px 0 0;display:grid;gap:14px}
+.card dt{font-size:13px;color:#4d5870}
+.card dd{margin:0;font:700 18px/1.3 "Times New Roman",Times,Tinos,serif}
+.card .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--coral);margin-right:8px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero band">
+<svg class="pitch" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3">
+  <rect x="40" y="40" width="1120" height="520"/><line x1="600" y1="40" x2="600" y2="560"/>
+  <circle cx="600" cy="300" r="90"/><circle cx="600" cy="300" r="5" fill="#fff"/>
+  <rect x="40" y="150" width="170" height="300"/><rect x="40" y="225" width="60" height="150"/>
+  <rect x="990" y="150" width="170" height="300"/><rect x="1100" y="225" width="60" height="150"/>
+  <path d="M210 245a70 70 0 0 1 0 110M990 245a70 70 0 0 0 0 110"/>
+</svg>
+<div class="wrap">
+  <div>
+    <h1>Victor Oluwatosin Atere</h1>
+    <p class="role">Physiotherapist · Doctor of Physiotherapy (tDPT) candidate · sports and musculoskeletal rehabilitation. I also work in health research, data analysis, AI training and brand design.</p>
+    <div class="btns">
+      <a class="btn main" href="Victor_Atere_CV.pdf">Download my CV</a>
+      <a class="btn" href="#contact">Contact me</a>
+    </div>
+  </div>
+  <aside class="card" aria-label="Quick facts">
+    <div class="tag"><span class="dot"></span>Currently available for remote and contract work</div>
+    <dl>
+      <div><dt>Current role</dt><dd>Club Physiotherapist, Remo Stars FC</dd></div>
+      <div><dt>Licence</dt><dd>Provisional licence, MRTB Nigeria</dd></div>
+      <div><dt>Studying</dt><dd>Transitional Doctor of Physiotherapy (tDPT), Wesley University</dd></div>
+      <div><dt>Based in</dt><dd>Ogun State, Nigeria · works remotely</dd></div>
+    </dl>
+  </aside>
+</div>
+</header>
+
+<style>
+nav.links{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.links .scroll{display:flex;gap:6px;max-width:1180px;margin:0 auto;padding:8px max(5vw,16px);overflow-x:auto}
+nav.links a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;color:var(--mute)}
+nav.links a:hover,nav.links a:focus-visible{background:var(--soft);color:var(--ink);outline:none}
+</style>
+<nav class="links" aria-label="Sections"><div class="scroll">
+  <a href="#about">About</a><a href="#services">What I do</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#design">Portfolio</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.about p{margin:0 0 14px;max-width:68ch}
+.facts{display:grid;gap:12px;align-content:start}
+.fact{background:var(--soft);border-radius:14px;padding:16px 18px}
+.fact b{display:block;font:800 26px/1.1 "Times New Roman",Times,Tinos,serif;color:var(--blue)}
+:root[data-theme=dark] .fact b{color:#8fa7ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .fact b{color:#8fa7ff}}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band about"><div class="wrap">
+  <div>
+    <h2>About me</h2>
+    <p>I am a physiotherapist who works pitch-side. As Club Physiotherapist at Remo Stars Football Club, I assess and treat injuries in professional footballers, from the first minutes of care through to return to play, and I support pre-season and mid-season player screening.</p>
+    <p>Alongside clinical work, I have spent over three years in health-sciences research: study design, survey work, SPSS analysis, evidence appraisal and scientific writing. I also evaluate AI outputs for model training, and I co-founded an online physiotherapy education platform where I coordinate 17+ physiotherapy leaders who answer questions from students and practitioners.</p>
+    <p>I care about accuracy, clear communication and work that holds up under scrutiny, whether that is a treatment plan, a results table or a brand identity.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>3+ years</b>health-sciences research and data analysis</div>
+    <div class="fact"><b>17+ leaders</b>coordinated on an online physiotherapy education platform</div>
+    <div class="fact"><b>2 languages</b>English (fluent) and Yoruba (native)</div>
+  </div>
+</div></section>
+
+<style>
+.services{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.svc{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+.svc svg{width:40px;height:40px;margin-bottom:12px}
+.svc p{margin:8px 0 0;color:var(--mute);font-size:16px}
+</style>
+<section id="services" class="band services"><div class="wrap">
+  <h2>What I do</h2>
+  <div class="grid">
+    <div class="svc">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#1d3fae"/><path d="M13 20h14M20 13v14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>
+      <h3>Sports and MSK physiotherapy</h3>
+      <p>Injury assessment, manual therapy, exercise prescription, pitch-side care and return-to-play rehabilitation, tracked with standard outcome measures.</p>
+    </div>
+    <div class="svc">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#ff5a3c"/><path d="M11 28V20M18 28V14M25 28V18M32 28V11" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>
+      <h3>Research and data analysis</h3>
+      <p>Study design, questionnaires and sampling, SPSS analysis (chi-square, Mann-Whitney U, Spearman, regression), results tables, literature reviews and reference checking.</p>
+    </div>
+    <div class="svc">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#0d1a45"/><path d="M12 21l6 6 11-13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>AI training and data</h3>
+      <p>RLHF tasks, data annotation and rating of AI outputs. Also data analysis, dashboards and SQL/Tableau reporting for health and business data.</p>
+    </div>
+    <div class="svc">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f2b705"/><path d="M12 28l4-12 12-4-4 12z" fill="#fff"/></svg>
+      <h3>Brand and presentation design</h3>
+      <p>Logos, brand identities, logo vectorisation, PowerPoint decks built to client templates, and graphics for events and businesses.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);display:grid;gap:26px}
+.tl li{position:relative;padding-left:24px}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--coral);border:3px solid var(--bg)}
+.tl .when{font-size:14px;font-weight:600;color:var(--mute);white-space:nowrap}
+.tl .org{color:var(--mute);font-size:16px}
+.tl ul{margin:8px 0 0;padding-left:18px}
+.tl ul li{padding:0}.tl ul li::before{display:none}
+.sub{font:700 15px "Times New Roman",Times,Tinos,serif;color:var(--mute);margin:34px 0 14px}
+</style>
+<section id="experience" class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <ol class="tl">
+    <li><h3>Club Physiotherapist</h3><div class="org">Remo Stars Football Club, Ogun State · <span class="when">Present</span></div>
+      <ul><li>Assess, diagnose and treat injuries in professional footballers, from acute care to return to play.</li><li>Provide pitch-side physiotherapy at training and on matchdays.</li><li>Support pre-season and mid-season screening and physical performance testing.</li></ul></li>
+    <li><h3>AI Training Specialist / Data Annotator</h3><div class="org">Outlier AI, remote contract · <span class="when">May 2026 – Present</span></div>
+      <ul><li>Annotate data and evaluate AI-generated outputs for RLHF projects.</li><li>Apply detailed task rubrics consistently across large volumes of work.</li></ul></li>
+    <li><h3>Research Consultant</h3><div class="org">Independent practice, Nigeria and international clients · <span class="when">Nov 2023 – Present</span></div>
+      <ul><li>Guide students and researchers on study design, methodology and SPSS analysis.</li><li>Build and interpret results tables; audited, cleaned and scored a 239-participant sleep-quality (PSQI) dataset.</li><li>Check reference lists against the published literature and correct inaccurate citations.</li></ul></li>
+    <li><h3>Co-Founder and Team Lead</h3><div class="org">Online physiotherapy education platform · <span class="when">Present</span></div>
+      <ul><li>Coordinate 17+ physiotherapy leaders answering clinical questions from students and practitioners.</li><li>Mentor students on clinical conditions, research methods and professional practice.</li></ul></li>
+    <li><h3>Case Study Discussion Facilitator</h3><div class="org">International online physiotherapy forum · <span class="when">Aug 2023 – Present</span></div>
+      <ul><li>Discuss patient management with physiotherapists in India, Pakistan, the USA and other countries.</li></ul></li>
+    <li><h3>Freelance Brand, Graphic and Presentation Designer</h3><div class="org">Fiverr and independent clients · <span class="when">Present</span></div>
+      <ul><li>Brand concept for the non-profit RootBridge; logo vectorisation; template-exact PowerPoint decks; event and business graphics.</li></ul></li>
+  </ol>
+  <p class="sub">Clinical training</p>
+  <ol class="tl">
+    <li><h3>Clinical Affiliation</h3><div class="org">Federal Medical Centre, Owo · <span class="when">Aug – Sep 2023</span></div>
+      <ul><li>Orthopaedic, neurological, cardiopulmonary and paediatric patients; hands-on manual therapy.</li></ul></li>
+    <li><h3>Clinical Posting</h3><div class="org">UNIMED Teaching Hospital, Ondo · <span class="when">Sep – Oct 2022</span></div>
+      <ul><li>Patient history, physical examination, special tests, exercise prescription and outcome documentation.</li></ul></li>
+  </ol>
+</div></section>
+
+<style>
+.research{background:var(--soft)}
+.paper{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+.paper .kind{font-size:15px;font-style:italic;color:var(--coral)}
+.paper h3{margin:6px 0 8px}
+.paper p{margin:0;color:var(--mute);font-size:16px}
+</style>
+<section id="research" class="band research"><div class="wrap">
+  <h2>Research</h2>
+  <div class="grid">
+    <article class="paper"><div class="kind">B.PT thesis · ACAPN Conference, Oct 2024</div>
+      <h3>Static balance in undergraduates with and without forward head posture</h3>
+      <p>Comparative study at UNIMED, Ondo. The abstract was presented at the ACAPN Annual Conference in October 2024.</p></article>
+    <article class="paper"><div class="kind">tDPT research · in progress</div>
+      <h3>Physical performance and injury risk among professional footballers</h3>
+      <p>Uses pre-season and mid-season screening data (FIFA PCMA-style assessments and fitness tests) at Remo Stars FC to examine how physical performance relates to injury, with validated measures and a season-long follow-up.</p></article>
+    <article class="paper"><div class="kind">Methods I work with</div>
+      <h3>Cross-sectional, correlational, comparative and systematic review designs</h3>
+      <p>Outcome measures include NPRS, SPADI, PSFS, WOMAC, TUG, Berg Balance Scale, NIHSS and PSQI.</p></article>
+  </div>
+  <h3 class="rs-h">Selected works</h3>
+  <p class="mute rs-p">A selection of research, writing and presentation projects I have worked on, by type of work. These are not all: I have completed many more across physiotherapy, nutrition, public health, management and social work.</p>
+  <div class="wf">
+    <label for="wq" class="vh">Search works</label>
+    <input id="wq" type="search" placeholder="Search titles, e.g. stroke, knee, HPV" autocomplete="off">
+    <div class="chipsf" id="wc"></div>
+  </div>
+  <p class="mute wn" id="wn" aria-live="polite"></p>
+  <div id="works"></div>
+  <p class="more">… and many more projects, available to discuss on request.</p>
+</div>
+<style>
+.rs-h{font-size:clamp(21px,2.4vw,26px);margin:44px 0 8px}
+.rs-p{margin:0 0 20px;max-width:72ch}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wf{display:grid;gap:12px;margin:0 0 10px}
+.wf input{font:17px "Times New Roman",Times,Tinos,serif;min-height:46px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);max-width:520px;width:100%}
+.wf input:focus-visible{outline:3px solid var(--coral);outline-offset:1px}
+.chipsf{display:flex;flex-wrap:wrap;gap:8px}
+.chipsf button{font:16px "Times New Roman",Times,Tinos,serif;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chipsf button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.wn{font-style:italic;margin:0 0 16px}
+.wg{margin:0 0 26px}
+.wg h4{font:700 20px/1.2 "Times New Roman",Times,Tinos,serif;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.wg h4 small{font-weight:400;font-style:italic;font-size:16px;color:var(--mute)}
+.wl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.wl li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;align-items:baseline}
+.wl li i{color:var(--coral);font-size:15px;white-space:nowrap}
+.more{font-style:italic;font-size:19px;margin:8px 0 0}
+.area{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px}
+.area .kind{font-size:14px;font-weight:600;color:var(--coral)}
+.area ul{margin:10px 0 0;padding-left:18px;color:var(--mute);font-size:16px}
+.area li{margin:3px 0}
+</style>
+<div>
+</div></section>
+
+<style>
+.proj{display:grid;gap:clamp(34px,5vw,60px)}
+.proj article{display:grid;gap:14px}
+.proj .kind{font-size:15px;font-style:italic;color:var(--coral)}
+.proj h3{font-size:clamp(21px,2.4vw,26px);margin-top:4px}
+.proj p{margin:0;color:var(--mute);max-width:70ch}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.shots button{flex:0 0 auto;width:min(78vw,340px);scroll-snap-align:start;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--soft);cursor:zoom-in}
+.shots button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.shots img{display:block;width:100%;height:240px;object-fit:cover;object-position:top}
+.shots span{display:block;padding:10px 12px;font-size:14px;text-align:left;color:var(--ink)}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(5,10,25,.92);display:none;align-items:center;justify-content:center;padding:56px 16px 16px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:8px}
+.lb button{position:absolute;top:10px;right:12px;min-width:44px;min-height:44px;border:0;border-radius:999px;background:#fff;color:#121a2a;font:600 15px "Times New Roman",Times,Tinos,serif;padding:0 16px;cursor:pointer}
+</style>
+<section id="design" class="band"><div class="wrap">
+  <h2>Portfolio</h2>
+  <div class="proj" id="proj"></div>
+</div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image preview"><button id="lbx" type="button">Close</button><img id="lbi" alt=""></div>
+
+<style>
+.skills{background:var(--soft)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:15px}
+</style>
+<section id="skills" class="band skills"><div class="wrap">
+  <h2>Skills and tools</h2>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{padding:14px 0;border-bottom:1px solid var(--line)}
+.rows b{display:block}
+.rows span{color:var(--mute);font-size:15px}
+</style>
+<section id="education" class="band"><div class="wrap edu">
+  <div><h2>Education</h2><ul class="rows">
+    <li><b>Transitional Doctor of Physiotherapy (tDPT)</b><span>Wesley University, Ondo · 2026 – 2027 (expected)</span></li>
+    <li><b>Bachelor of Physiotherapy (B.PT)</b><span>University of Medical Sciences (UNIMED), Ondo · 2018 – 2024 · Clinical Group Leader, Research Committee member</span></li>
+    <li><b>Master of Business Administration (MBA)</b><span>Quantic School of Business and Technology</span></li>
+  </ul></div>
+  <div><h2>Licence and certificates</h2><ul class="rows" id="certs"></ul></div>
+</div></section>
+
+<style>
+.contact{background:var(--deep);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:start}
+.cform{display:grid;gap:12px}
+.cform label{display:grid;gap:4px;font-size:15px;color:#c9d4f2}
+.cform input,.cform select,.cform textarea{font:16px "Times New Roman",Times,Tinos,serif;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff}
+.cform select option{color:#121a2a}
+.cform input:focus-visible,.cform select:focus-visible,.cform textarea:focus-visible{outline:3px solid var(--coral);outline-offset:1px}
+.cform button{min-height:46px;border:0;border-radius:999px;background:var(--coral);color:#1a0a06;font:700 17px "Times New Roman",Times,Tinos,serif;cursor:pointer}
+@media(max-width:1000px){.contact .wrap{grid-template-columns:1fr 1fr}.contact .wrap>div:first-child{grid-column:1/-1}}
+.contact p{color:#c9d4f2;margin:0}
+.clist{display:grid;gap:12px}
+.clist a{display:flex;flex-direction:column;background:rgba(255,255,255,.08);border-radius:14px;padding:14px 18px;text-decoration:none;min-height:44px}
+.clist a:hover,.clist a:focus-visible{background:rgba(255,255,255,.16);outline:none}
+.clist small{color:#c9d4f2}
+footer{padding:22px max(5vw,16px);text-align:center;font-size:14px;color:var(--mute)}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="band contact"><div class="wrap">
+  <div><h2>Let's work together</h2><p>Open to physiotherapy roles, research and data projects, AI training contracts and design work.</p></div>
+  <form class="cform" id="cf" action="https://formsubmit.co/victoratere4@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New message from your portfolio website">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="https://victoratere5-source.github.io/thanks.html" id="cnext">
+    <input type="text" name="_honey" class="vh" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+    <label>What do you need?<select name="service">
+      <option>Physiotherapy / sports rehab</option><option>Research or data analysis</option><option>AI training / evaluation</option><option>Brand or presentation design</option><option>Job opportunity</option><option>Something else</option></select></label>
+    <label>Message<textarea name="message" rows="4" required></textarea></label>
+    <button type="submit">Send message</button>
+  </form>
+  <div class="clist">
+    <a href="mailto:victoratere4@gmail.com"><small>Email</small>victoratere4@gmail.com</a>
+    <a href="https://wa.me/2347066239982"><small>WhatsApp</small>+234 706 623 9982</a>
+    <a href="https://linkedin.com/in/aterevictor"><small>LinkedIn</small>linkedin.com/in/aterevictor</a>
+  </div>
+</div></section>
+<footer>© <span id="yr">2026</span> Victor Oluwatosin Atere</footer>
+
+<script>
+{
+const skills=[
+ ["Clinical physiotherapy",["MSK and sports injury assessment","Return-to-play rehabilitation","Pitch-side and matchday care","Manual therapy","Exercise prescription","Outcome measures (NPRS, SPADI, PSFS, WOMAC, TUG, Berg, NIHSS, PSQI)","Clinical documentation"]],
+ ["Research and statistics",["Study design","Survey design and multi-stage sampling","IBM SPSS","Chi-square, Mann-Whitney U, Spearman, regression","Data cleaning, scoring and auditing","Literature reviews","Evidence appraisal","APA referencing and reference verification"]],
+ ["Data science and analytics",["Data science and business analytics","Data analysis","Data visualisation and dashboards","Tableau","SQL","Databases and information systems","Data quality and documentation","Data governance and access control"]],
+ ["AI training",["RLHF and AI output evaluation","Data annotation","Rubric-based evaluation","Quality assurance at volume","Prompt writing"]],
+ ["Finance, audit and risk",["Financial analysis and reporting","Audit execution and documentation","Risk management and compliance","Internal controls","Bookkeeping and reconciliations"]],
+ ["Cybersecurity and IT",["Cybersecurity fundamentals","Access management","Data protection practices","Computer configuration","Software troubleshooting and IT support","Basic HTML"]],
+ ["Writing and communication",["Scientific and medical writing","Technical writing","Content and creative writing","SEO writing","Editing and proofreading","Stakeholder communication"]],
+ ["Design",["Brand identity and logo design","Logo vectorisation","Presentation design","Event and business graphics","Mock-ups and touchpoints","Print-ready deliverables"]],
+ ["Software",["Microsoft Excel (pivot tables, dashboards)","Word","PowerPoint","Google Sheets","Canva","IBM SPSS","Tableau"]],
+ ["Leadership and work style",["Team leadership and mentoring","Problem solving","Critical thinking","Attention to detail","Time management","Adaptability","Remote contract work"]]
+];
+const works=[
+ ["Full research works","Chapters 1–5",[
+  ["Evaluation of Sarcopenia, Balance and Fall Risk Among Community-Dwelling Older Adults in Ondo State","Full work · correlational"],
+  ["Relationship Among Plantarflexors, Dorsiflexors Strength and Dynamic Balance of Apparently Healthy Individuals","Full work"],
+  ["Cross-Cultural Adaptation and Psychometric Properties of the Yoruba Version of the Knee Osteoarthritis Fears and Beliefs Questionnaire","Full work"],
+  ["Cardiorespiratory Responses to Squat Jump and Press-Up Exercises Among Apparently Healthy Young Adults","Full work"],
+  ["Intermittent Fasting Trends and Nutrient Adequacy Among Young Adults","Full work · nutrition"],
+  ["Awareness, Knowledge and Perception of the Prosthetics and Orthotics Profession Among Physiotherapy Students","Full work"],
+  ["Attitude and Barriers to Community-Based Rehabilitation Among Physiotherapists in Ondo State","Full work"],
+  ["Knowledge of HPV and Acceptability of the HPV Vaccine Among Female Undergraduates","Full work · 360 participants"]]],
+ ["Research proposals","Chapters 1–3",[
+  ["Effect of Knee Traction Therapy on Pain, Quality of Life, Gait Parameters and Intercondylar Space in Knee Osteoarthritis","Proposal"],
+  ["Effects of Infrared Radiation Therapy on Pain and Disability in Patients with Chronic Low Back Pain","Proposal"],
+  ["Barriers and Facilitators to the Use of Mobile Health Apps Among Patients Managing Knee Osteoarthritis","Proposal"],
+  ["Knowledge and Practice of Menstrual Hygiene Among Female Secondary School Students","Proposal"],
+  ["Impact of Non-Monetary Incentives in Retaining Healthcare Professionals in Nigeria's Public Health Sector","Chapters 1 & 3"],
+  ["Anxiety and Psychological Variables of Sport Performance in Basketball Players","Chapters 1 & 3"]]],
+ ["Systematic reviews and literature reviews","",[
+  ["Prolonged Effect of PNF Exercises on Motor Recovery Following Hemispheric Cerebrovascular Disease: A Systematic Review","Systematic review · proposal"],
+  ["Efficacy of Mirror Therapy Versus Conventional Physiotherapy on Upper Limb Function After Stroke: A Systematic Review","Systematic review · Chapters 1–3"],
+  ["Comparative Effectiveness of Isometric Resisted Exercises and Kinesiotaping on Quality of Life Among Pregnant Women with Sacroiliac Joint Pain","Chapter 2"],
+  ["Work-Related Musculoskeletal Disorders: Prevalence, Risk Factors and Occupational Health","Literature review"]]],
+ ["Conference and journal-level work","",[
+  ["Comparison Between Static Balance Among Undergraduates With or Without Forward Head Posture","Co-author · ACAPN 2024"],
+  ["Knowledge and Application of the Nwugarian Manual Therapy Technique Among Physiotherapy Students in South West Nigeria","Conference abstract"],
+  ["Determinants and Pattern of Complementary and Alternative Medicine Use Among Cancer Patients","Journal manuscript"],
+  ["Physical Performance and Injury Risk Among Professional Footballers at Remo Stars FC","tDPT research · in progress"]]],
+ ["International course papers","European university clients",[
+  ["Analysis of the Legal Norm Structure: Hypothesis, Disposition and Sanction","Assignment"],
+  ["The Role of Social Work in Addressing and Preventing Domestic Violence","Course paper"],
+  ["Roles of Social Workers in Addressing Stigma in Mental Health Services","Course paper"],
+  ["Strategies for Effective Social Media Content Creation","Course paper"],
+  ["Leadership Styles and Organisational Performance in the Public Sector","Term paper"],
+  ["Corporate Social Responsibility and Sustainable Business Practice in Emerging Markets","Course paper"],
+  ["Role of Digital Technology in Modern Social Work Practice","Course paper"]]],
+ ["Presentations and seminar papers","",[
+  ["Effect of Aerobic Exercise on Blood Pressure Control Among Hypertensive Patients","Clinical presentation · 18 slides"],
+  ["Nigeria's International Trade Balance: GDP, Export, Import and Economic Growth Analysis","52-slide deck and report"],
+  ["StudyBuddy Platform: Academic Learning Tool","Presentation"],
+  ["Physiotherapy in Sports Injury Management","Seminar paper"],
+  ["Ergonomics and Workplace Health: A Public Sector Seminar Report","Seminar report"],
+  ["Introduction to Complementary Medicine","Course paper"]]],
+ ["Data and design projects","",[
+  ["Audit, Cleaning and Scoring of a 239-Participant Sleep Quality (PSQI) Dataset","Data analysis"],
+  ["RootBridge Non-Profit Brand Identity","Brand identity"],
+  ["Brimora Data-Backed Buyer Persona and Value Proposition","Strategy and design"]]]
+];
+
+const projects=[
+ {kind:"Brand identity · non-profit",title:"RootBridge — rural youth, digital futures",text:"A full brand concept for a non-profit that connects rural youth in Belgium and Europe to digital skills. Logo system with three proposals, colour and type system, a key visual, and touchpoints: mobile app sign-up, website homepage and branded tote bag.",
+  shots:[["rootbridge-logo.jpg","Primary logo lockup"],["rootbridge-icon.jpg","Bridge and roots icon study"],["rootbridge-proposals.jpg","Three logo proposals and logo anatomy"],["rootbridge-key-visual.jpg","Key visual: image, slogan and logo"],["rootbridge-app.jpg","Mobile app registration screen"],["rootbridge-website.jpg","Website homepage"],["rootbridge-tote.jpg","Branded tote bag"]]},
+ {kind:"Marketing strategy · document design",title:"Brimora — data-backed buyer persona",text:"A buyer persona, jobs-to-be-done profile, value proposition canvas and homepage selling proposition for a smart water-bottle concept, grounded in behavioural research and designed as a clean dark-theme report.",
+  shots:[["brimora-persona.jpg","Buyer persona"],["brimora-canvas.jpg","Value proposition canvas"],["brimora-usp.jpg","Homepage selling proposition"]]},
+ {kind:"Clinical presentation · 18 slides",title:"Aerobic exercise and blood pressure in hypertension",text:"An evidence-based clinical deck covering mechanisms, systematic-review evidence, dose response, guideline recommendations and a FITT exercise prescription for hypertensive patients.",
+  shots:[["deck-cover.jpg","Title slide"],["deck-mechanisms.jpg","Mechanisms of blood pressure reduction"],["deck-fitt.jpg","FITT prescription framework"]]}
+];
+const certs=[
+ ["Provisional Licence","Medical Rehabilitation Therapists Board of Nigeria (MRTB)"],
+ ["Web3 and Data Analysis Fundamentals","U-COHUB Apex Bootcamp · Apr 2024"],
+ ["Sustainable Development Goals Certificate","Jobberman"],
+ ["Unlocking Investment and Finance in Emerging Markets","edX / World Bank Group · Oct 2017"],
+ ["Associate Accounting Technician (AAT)","ICAN · Jun 2016"],
+ ["RLHF and AI Evaluation training","Outlier AI"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('sk').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+document.getElementById('certs').innerHTML=certs.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('');
+let wf='All',wq='';
+const wEl=document.getElementById('works'),wcEl=document.getElementById('wc'),wnEl=document.getElementById('wn'),wqEl=document.getElementById('wq');
+const renderWorks=()=>{const q=wq.trim().toLowerCase();let n=0;
+ wEl.innerHTML=works.filter(([h])=>wf==='All'||h===wf).map(([h,sub,l])=>{const it=l.filter(([t,k])=>!q||(t+' '+k).toLowerCase().includes(q));n+=it.length;return it.length?`<div class="wg"><h4>${esc(h)}${sub?` <small>${esc(sub)}</small>`:''}</h4><ol class="wl">${it.map(([t,k])=>`<li><span>${esc(t)}</span><i>${esc(k)}</i></li>`).join('')}</ol></div>`:''}).join('');
+ wnEl.textContent=n?`Showing ${n} of ${works.reduce((a,w)=>a+w[2].length,0)} listed works`:'No listed works match. Ask me — I have done many more.'};
+wcEl.innerHTML=['All',...works.map(w=>w[0])].map(h=>`<button type="button" aria-pressed="${h==='All'}" data-h="${esc(h)}">${esc(h)}</button>`).join('');
+wcEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;wf=b.dataset.h;wcEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderWorks()});
+wqEl.addEventListener('input',()=>{wq=wqEl.value;renderWorks()});
+renderWorks();
+document.getElementById('proj').innerHTML=projects.map(p=>`<article><div><div class="kind">${esc(p.kind)}</div><h3>${esc(p.title)}</h3></div><p>${esc(p.text)}</p><div class="shots">${p.shots.map(([f,c])=>`<button type="button" data-src="${esc(f)}" data-alt="${esc(c)}"><img src="${esc(f)}" alt="${esc(c)}" loading="lazy"><span>${esc(c)}</span></button>`).join('')}</div></article>`).join('');
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbx=document.getElementById('lbx');
+let last=null;
+const close=()=>{lb.classList.remove('on');lbi.removeAttribute('src');if(last)last.focus()};
+document.getElementById('proj').addEventListener('click',e=>{const b=e.target.closest('button[data-src]');if(!b)return;last=b;lbi.src=b.dataset.src;lbi.alt=b.dataset.alt;lb.classList.add('on');lbx.focus()});
+lbx.addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('on'))close()});
+document.getElementById('cnext').value=location.origin.startsWith('http')?location.origin+location.pathname.replace(/[^/]*$/,'')+'thanks.html':'';
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
